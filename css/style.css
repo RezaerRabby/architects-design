@@ -1,0 +1,263 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-font{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar{
+    /* display: flex; */
+    /* width: 1440px;
+    margin: 0 auto; */
+    justify-content: space-between;
+    /* justify-content: center; */
+    justify-items: center;
+}
+.display-flex{
+  display: flex;
+}
+.brand{
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.nav-links{
+    /* display: flex; */
+}
+.nav-item{
+  /* padding: 20px 20px; */
+  list-style: none;
+  margin-right: 30px;
+  font-size: 1rem;
+
+
+}
+
+.nav-link{
+  text-decoration: none;
+  font-weight: 500;
+ 
+}
+
+.btn-primary{
+  background-color: #FF900E;
+  color: white;
+  padding: 20px 25px;
+  border-radius: 10px ;
+  border: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 30px;
+}
+
+.drak-1{
+  color: #131313;
+}
+.drak-2{
+  color: #424242;
+}
+.drak-3{
+  color: #727272;
+}
+.bg-light{
+  background-color: rgba(255, 144, 14, 0.1);
+}
+.navbar, .banner{
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.banner{
+  /* justify-content: center; */
+}
+.banner-content{
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 50px;
+
+
+}
+
+.banner-title{
+  font-weight: 700;
+  font-size: 4rem;
+}
+
+.banner-description{
+  font-size: 1rem;
+}
+
+.banner-img{
+  width: 100%;
+}
+
+
+
+/* main part */
+main{
+  max-width: 1440px;
+  margin: 0 auto;
+}
+main > section{
+  margin-top: 130px;
+  margin-bottom: 130px;
+}
+.teams{
+  align-items: center;
+}
+.team-img{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.our-features{
+  margin-left: 130px;
+  max-width: 530px;
+}
+.our-title{
+  font-weight: 700;
+  font-size: 3rem;
+}
+.our-description{
+  font-size: 1rem;
+}
+
+/* some Facts */
+
+.section-title{
+  font-size: 3rem;
+  font-weight: 700;
+}
+.fact-description{
+  max-width: 540px;
+
+}
+
+.Facts-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.fact-card{
+  border: 1px solid #FF900E;
+  width: 240px;
+  height: 240px;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.fact-number{
+  font-weight: 600;
+  font-size: 2.8rem;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+.fact-name{
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* some Facts end */
+/* our-sponsers */
+
+.sponser-info{
+  max-width: 540px;
+  margin: 50px auto;
+  text-align: center;
+}
+.sponser-title{
+  font-weight: 700;
+  font-size: 3rem;
+}
+.sponser-description{
+  font-size: 1.25rem;
+
+}
+.sponser-img{
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+}
+
+/* our-sponsers end */
+
+/* footer style */
+
+.footer-page{
+  max-width: 1440px;
+  margin:0 auto;
+  display: grid;
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 130px;
+  background-color: #FFF4E7;
+  border-radius: 50px;
+  
+}
+.footer-title{
+  /* font-weight: 700; */
+  font-size: 2rem;
+ 
+  
+}
+
+
+/* footer style end */
+
+/* responsip media query*/
+
+@media screen and (max-width: 576px){
+  .navbar, .nav-links, .teams{
+    flex-direction: column;
+  }
+  .nav-links{
+    align-items: center;
+  }
+
+  .team-img,
+  .Facts-container,
+  .sponser-img{
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .our-features{
+    margin-left: 20px;
+  }
+  .Facts-container{
+    justify-items: center;
+    gap: 24px;
+
+  }
+  .sponser-img{
+    justify-items: center;
+    gap: 50px;
+}
+
+  .footer-page{
+    justify-content: center;
+      
+    }
+
+ }
+
+
+/* medium devics */
+@media screen and (min-width: 576px) and (max-width: 992px){
+  .teams{
+    flex-direction: column;
+  }
+  .our-features{
+    margin-left: 50px auto;
+  }
+  .sponser-img, .Facts-container{
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    justify-items: center;
+
+  
+}
+}
